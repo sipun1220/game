@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Says Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="game-shell">
+    <section class="game-display">
+        <p class="eyebrow">Neon Memory Challenge</p>
+        <h1>Simon Says Arcade</h1>
+        <h2>Press any key to start</h2>
+        <p class="hint">Watch the sequence, then repeat it with the pads below.</p>
+
+        <div class="hud" aria-label="Game stats">
+            <div class="hud-card">
+                <span class="hud-label">Stage</span>
+                <strong id="stage-value">0</strong>
+            </div>
+            <div class="hud-card">
+                <span class="hud-label">Best</span>
+                <strong id="best-value">0</strong>
+            </div>
+            <div class="hud-card hud-card-wide">
+                <span class="hud-label">Status</span>
+                <strong id="status-text">Ready</strong>
+            </div>
+        </div>
+    </section>
+
+    <div class="status-bar" aria-label="Game status">
+        <span class="status-chip">Live</span>
+        <span class="status-chip status-chip-muted">Classic mode</span>
+    </div>
+
+    <div class="audio-panel" aria-label="Audio controls">
+        <button class="audio-button" id="mute-toggle" type="button">Sound: On</button>
+        <label class="audio-slider-wrap" for="volume-slider">
+            <span>Volume</span>
+            <input id="volume-slider" type="range" min="0" max="100" value="42" />
+        </label>
+    </div>
+
+    <div class="btn-container" aria-label="Simon Says controls">
+        <div class="line-one">
+            <div class="btn red" type="button" id="red">1</div>
+            <div class="btn yellow" type="button" id="yellow">2</div>
+        </div>
+
+        <div class="line-two">
+            <div class="btn green" type="button" id="green">3</div>
+            <div class="btn purple" type="button" id="purple">4</div>
+        </div>
+    </div>
+
+    <p class="footer-note">Audio and effects are generated in-browser for a more arcade-like feel.</p>
+</main>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
